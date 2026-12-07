@@ -1,0 +1,10 @@
+Metric,Value
+Mean terminal price,108.58738510274036
+Median terminal price,105.10416105566016
+5th percentile price,69.38803305488577
+95th percentile price,158.90193030646176
+Probability of losing money,42.309999999999995
+Probability of falling below $80,13.750000000000002
+Probability of exceeding $120,30.380000000000003
+5% VaR (return),-30.611966945114226
+5% CVaR (return),-37.21149011385821
